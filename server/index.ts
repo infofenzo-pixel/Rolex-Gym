@@ -56,8 +56,8 @@ app.use((req, res, next) => {
     serveStatic(app);
   }
 
-  // Serve the app on port 3005
-  const port = 3005;
+  // Serve the app on port 3006 to avoid conflicts
+  const port = 3006;
   server.listen(port, 'localhost', () => {
     log(`serving on port ${port}`);
   });

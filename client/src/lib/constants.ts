@@ -166,27 +166,24 @@ export const BENEFITS = [
 export const TESTIMONIALS = [
   {
     id: "testimonial1",
-    name: "Ananya Sharma",
+    name: "Vikram",
     since: "Member since 2021",
     text: "Joining ROLEX FITNESS STUDIO was one of the best decisions I've made. The trainers are incredibly knowledgeable and supportive. I've lost 15kg in just 6 months and feel stronger than ever!",
     rating: 5,
-    imageUrl: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&h=100",
   },
   {
     id: "testimonial2",
-    name: "Vikram Mehta",
+    name: "Ramkumar",
     since: "Member since 2022",
     text: "The facilities at ROLEX FITNESS STUDIO are top-notch and the atmosphere is really motivating. As someone who used to hate working out, I now look forward to my gym sessions. The results speak for themselves!",
     rating: 5,
-    imageUrl: "https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&h=100",
   },
   {
     id: "testimonial3",
-    name: "Kavita Nair",
+    name: "Lokesh",
     since: "Member since 2020",
     text: "I've been a member of several gyms in Vellore, but ROLEX FITNESS STUDIO stands out for its clean facilities, professional staff, and the community feeling. The 6-month plan is excellent value for money.",
     rating: 4.5,
-    imageUrl: "https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&h=100",
   },
   {
     id: "testimonial4",

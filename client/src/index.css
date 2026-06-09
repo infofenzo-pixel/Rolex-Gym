@@ -15,26 +15,26 @@
   --card-foreground: 0 0% 98%;
   --border: 220 10% 15%;
   --input: 220 10% 15%;
-  --primary: 0 100% 50%;
+  --primary: 120 100% 50%;
   --primary-foreground: 0 0% 100%;
   --secondary: 220 10% 4%;
   --secondary-foreground: 0 0% 98%;
-  --accent: 0 100% 50%;
+  --accent: 120 100% 50%;
   --accent-foreground: 0 0% 98%;
-  --destructive: 0 62.8% 30.6%;
+  --destructive: 120 62.8% 30.6%;
   --destructive-foreground: 0 0% 98%;
-  --ring: 0 100% 50%;
+  --ring: 120 100% 50%;
   --radius: 0.5rem;
 
-  --chart-1: 0 100% 50%;
-  --chart-2: 0 70% 45%;
+  --chart-1: 120 100% 50%;
+  --chart-2: 120 70% 45%;
   --chart-3: 211 100% 50%;
   --chart-4: 43 96% 56%;
   --chart-5: 283 39% 53%;
 
   --sidebar-background: 240 10% 3.9%;
   --sidebar-foreground: 0 0% 98%;
-  --sidebar-primary: 0 100% 50%;
+  --sidebar-primary: 120 100% 50%;
   --sidebar-primary-foreground: 0 0% 100%;
   --sidebar-accent: 142 70.6% 45.3%;
   --sidebar-accent-foreground: 0 0% 98%;
@@ -369,8 +369,8 @@
   /* Cyber grid pattern */
   .bg-grid-pattern {
     background-image: 
-      linear-gradient(to right, rgba(255, 0, 0, 0.1) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(255, 0, 0, 0.1) 1px, transparent 1px);
+      linear-gradient(to right, rgba(0, 255, 0, 0.1) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0, 255, 0, 0.1) 1px, transparent 1px);
     background-size: 20px 20px;
   }
 }

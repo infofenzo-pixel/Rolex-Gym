@@ -114,13 +114,6 @@ const Testimonials = () => {
                   "{testimonial.text}"
                 </p>
                 <div className="flex items-center">
-                  <div className="w-12 h-12 rounded-full overflow-hidden mr-4">
-                    <img 
-                      src={testimonial.imageUrl} 
-                      alt={testimonial.name} 
-                      className="w-full h-full object-cover" 
-                    />
-                  </div>
                   <div>
                     <h4 className="font-bold text-white">{testimonial.name}</h4>
                     <p className="text-primary text-sm">{testimonial.since}</p>
